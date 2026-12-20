@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" role="img" aria-label="I'm Ganesh — Java Full-Stack Developer Studio">
+  <defs>
+    <clipPath id="hero-stage-clip">
+      <rect x="0.75" y="0.75" width="838.5" height="308.5" rx="24" />
+    </clipPath>
+    <linearGradient id="sun-beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="blob-peach" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD4C2" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#FFEAE2" stop-opacity="0.10" />
+    </linearGradient>
+    <linearGradient id="blob-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CFE4FF" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#DCFCE7" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="laptop-shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#DDE3EC" />
+    </linearGradient>
+    <linearGradient id="hoodie-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF7D63" />
+      <stop offset="100%" stop-color="#E5563B" />
+    </linearGradient>
+    <filter id="hero-soft-sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#47362C" flood-opacity="0.10" />
+    </filter>
+    <style>
+      @keyframes waveHand {
+        0%, 100% { transform: rotate(-14deg); }
+        50% { transform: rotate(16deg); }
+      }
+      @keyframes brushPulse {
+        0%, 100% { stroke-dashoffset: 0; opacity: 0.92; }
+        50% { stroke-dashoffset: 6; opacity: 1; }
+      }
+      .wave-glyph {
+        transform-box: fill-box;
+        transform-origin: 70% 80%;
+        animation: waveHand 1.5s ease-in-out infinite;
+      }
+      .brush-line {
+        stroke-dasharray: 185 8;
+        animation: brushPulse 3.6s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-stage-clip)">
+    <rect x="0" y="0" width="840" height="310" fill="#FAF7F2" />
+
+    <!-- Drifting Pastel Ambient Blobs -->
+    <g>
+      <circle cx="712" cy="84" r="145" fill="url(#blob-peach)" />
+      <animateTransform attributeName="transform" type="translate" values="0 0; -14 10; 0 0" dur="10s" repeatCount="indefinite" />
+    </g>
+    <g>
+      <circle cx="520" cy="272" r="138" fill="url(#blob-sky)" />
+      <animateTransform attributeName="transform" type="translate" values="0 0; 16 -10; 0 0" dur="12s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Sunlit Diagonal Light Beams -->
+    <polygon points="430,0 590,0 380,310 210,310" fill="url(#sun-beam)" opacity="0.25" />
+    <polygon points="620,0 740,0 540,310 430,310" fill="url(#sun-beam)" opacity="0.22" />
+  </g>
+  <rect x="0.75" y="0.75" width="838.5" height="308.5" rx="24" fill="none" stroke="#E8DFD5" stroke-width="1.5" />
+
+  <!-- ================= LEFT COLUMN: HUMAN, CLEAR, ALIVE ================= -->
+  <!-- Greeting Pill with Rocking Wave Glyph -->
+  <rect x="44" y="38" width="256" height="32" rx="16" fill="#FFF0EB" stroke="#F8D2C6" stroke-width="1" />
+  <g transform="translate(56, 45)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-14 10 13; 16 10 13; -14 10 13" dur="1.4s" repeatCount="indefinite" />
+      <path d="M5 13 C3 10.5 2.5 7 4.2 5.2 C5.2 4.2 6.8 5.4 7.3 7 L6.5 3.6 C6.3 2.1 8.4 1.8 8.9 3.3 L9.6 6.2 L10.2 3.4 C10.6 2 12.6 2.5 12.2 4.1 L11.5 7.4 L12.9 5.5 C13.8 4.4 15.2 5.6 14.3 7.2 L11.4 13.5 C10.2 15.6 6.8 15.5 5 13 Z" fill="#F06449" stroke="#D94E34" stroke-width="0.6" stroke-linejoin="round" />
+    </g>
+  </g>
+  <text x="80" y="58" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#D94E34">HELLO WORLD  &#x00B7;  OPEN TO BUILD</text>
+
+  <!-- Big Expressive Headline -->
+  <text x="44" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.4" fill="#1C1917">I'm Ganesh.</text>
+  <path class="brush-line" d="M122 138 Q166 146 212 138 T306 139" fill="none" stroke="#F06449" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Proud Primary Identity -->
+  <text x="44" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" letter-spacing="-0.2" fill="#2563EB">Java Full-Stack Developer</text>
+
+  <!-- Warm 2-Line Human Caption -->
+  <text x="44" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#57504B">Engineering rock-solid Spring Boot &amp; React systems &#x2014;</text>
+  <text x="44" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#57504B">and bringing interfaces to life with 3D, shaders &amp; motion.</text>
+
+  <!-- Minimal Live Status Ribbon -->
+  <g>
+    <circle cx="51" cy="266" r="4" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="51" cy="266" r="7" fill="none" stroke="#10B981" stroke-width="1.3">
+      <animate attributeName="r" values="4;10" dur="2.1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;0" dur="2.1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <text x="66" y="270.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#6B625B">Tamil Nadu, India  &#x2022;  Spring Boot &#x00B7; React &#x00B7; Kotlin &#x00B7; 3D</text>
+
+  <!-- ================= RIGHT COLUMN: LIVING STUDIO CHARACTER DIORAMA ================= -->
+  <!-- Subtle Floor Shadow under Floating Desk -->
+  <ellipse cx="656" cy="260" rx="134" ry="12" fill="#9A897A" opacity="0.16" />
+
+  <!-- Cute Breathing Studio Coder Character (Behind Desk) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4.5; 0 0" dur="3.4s" repeatCount="indefinite" />
+
+    <!-- Cozy Coral Hoodie Body -->
+    <path d="M588 228 C588 168 704 168 704 228 Z" fill="url(#hoodie-grad)" stroke="#D94E34" stroke-width="1.2" />
+    <!-- Hoodie Collar Arc & Strings -->
+    <path d="M622 184 Q646 198 670 184" fill="none" stroke="#FFF0EB" stroke-width="3" stroke-linecap="round" opacity="0.78" />
+    <line x1="636" y1="194" x2="635" y2="210" stroke="#FFF0EB" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+    <line x1="656" y1="194" x2="657" y2="210" stroke="#FFF0EB" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Studio Headphones Band & Earcups -->
+    <path d="M598 142 C594 86 698 86 694 142" fill="none" stroke="#1C1917" stroke-width="6.5" stroke-linecap="round" />
+    <rect x="586" y="128" width="16" height="32" rx="8" fill="#3B82F6" stroke="#1C1917" stroke-width="1.5" />
+    <rect x="690" y="128" width="16" height="32" rx="8" fill="#3B82F6" stroke="#1C1917" stroke-width="1.5" />
+
+    <!-- Matte-White Rounded Head -->
+    <g filter="url(#hero-soft-sh)">
+      <rect x="598" y="98" width="96" height="82" rx="38" fill="#FFFFFF" stroke="#E6DCD2" stroke-width="1.6" />
+    </g>
+    <!-- Soft Rosy Cheeks -->
+    <ellipse cx="617" cy="151" rx="7.5" ry="4.5" fill="#FECACA" opacity="0.75" />
+    <ellipse cx="675" cy="151" rx="7.5" ry="4.5" fill="#FECACA" opacity="0.75" />
+
+    <!-- Expressive Blinking Pill Eyes -->
+    <rect x="625" y="131" width="9" height="15" rx="4.5" fill="#1C1917">
+      <animate attributeName="height" values="15;15;1.6;15;15" keyTimes="0;0.84;0.88;0.92;1" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="131;131;137.7;131;131" keyTimes="0;0.84;0.88;0.92;1" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="628" cy="135.5" r="2" fill="#FFFFFF">
+      <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.84;0.88;0.92;1" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+
+    <rect x="658" y="131" width="9" height="15" rx="4.5" fill="#1C1917">
+      <animate attributeName="height" values="15;15;1.6;15;15" keyTimes="0;0.84;0.88;0.92;1" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="131;131;137.7;131;131" keyTimes="0;0.84;0.88;0.92;1" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="661" cy="135.5" r="2" fill="#FFFFFF">
+      <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;0.84;0.88;0.92;1" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Friendly Happy Smile -->
+    <path d="M638 156 Q646 164 654 156" fill="none" stroke="#1C1917" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+
+  <!-- Floating Rounded Desk Platform -->
+  <g filter="url(#hero-soft-sh)">
+    <rect x="524" y="226" width="264" height="18" rx="9" fill="#FFFFFF" stroke="#E8DFD5" stroke-width="1.4" />
+    <rect x="536" y="236" width="240" height="4" rx="2" fill="#EDE3D9" opacity="0.6" />
+  </g>
+
+  <!-- Sleek Silver Laptop -->
+  <g filter="url(#hero-soft-sh)">
+    <rect x="602" y="182" width="88" height="48" rx="8" fill="url(#laptop-shell)" stroke="#CBD5E1" stroke-width="1.4" />
+    <circle cx="646" cy="206" r="6.5" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.4" />
+    <circle cx="646" cy="206" r="2.6" fill="#3B82F6">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <rect x="594" y="225" width="104" height="6" rx="3" fill="#CBD5E1" />
+
+  <!-- Cute Alternating Typing Hands on Keyboard -->
+  <g>
+    <rect x="606" y="216" width="18" height="13" rx="6.5" fill="#FFFFFF" stroke="#E6DCD2" stroke-width="1.3" />
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3.2; 0 0; 0 -1; 0 0" dur="0.72s" repeatCount="indefinite" />
+  </g>
+  <g>
+    <rect x="668" y="216" width="18" height="13" rx="6.5" fill="#FFFFFF" stroke="#E6DCD2" stroke-width="1.3" />
+    <animateTransform attributeName="transform" type="translate" values="0 -2.6; 0 0; 0 -3.2; 0 0; 0 -2.6" dur="0.68s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Steaming Java Coffee Mug -->
+  <g transform="translate(722, 196)">
+    <!-- 3 Rising Coral Steam Curls -->
+    <path d="M8 -4 Q4 -12 8 -20 T8 -34" fill="none" stroke="#F06449" stroke-width="2" stroke-linecap="round" opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0" dur="2.4s" begin="0s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0 4; 0 -10" dur="2.4s" begin="0s" repeatCount="indefinite" />
+    </path>
+    <path d="M16 -2 Q20 -10 16 -18 T16 -32" fill="none" stroke="#F06449" stroke-width="2" stroke-linecap="round" opacity="0">
+      <animate attributeName="opacity" values="0;0.7;0" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0 4; 0 -10" dur="2.4s" begin="0.8s" repeatCount="indefinite" />
+    </path>
+    <path d="M24 -5 Q20 -13 24 -21 T24 -33" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round" opacity="0">
+      <animate attributeName="opacity" values="0;0.65;0" dur="2.4s" begin="1.6s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0 4; 0 -10" dur="2.4s" begin="1.6s" repeatCount="indefinite" />
+    </path>
+    <!-- Mug Handle & Body -->
+    <path d="M30 8 C38 8 38 22 30 22" fill="none" stroke="#E5D9CD" stroke-width="3.2" stroke-linecap="round" />
+    <rect x="0" y="0" width="32" height="31" rx="7" fill="#FFFFFF" stroke="#E5D9CD" stroke-width="1.4" />
+    <rect x="0" y="11" width="32" height="7" fill="#F06449" opacity="0.88" />
+  </g>
+
+  <!-- 3 Orbiting Floating Creative Artifacts -->
+  <!-- 1: { Java } Pill -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4.2s" repeatCount="indefinite" />
+    <g filter="url(#hero-soft-sh)">
+      <rect x="504" y="100" width="76" height="30" rx="15" fill="#FFFFFF" stroke="#3B82F6" stroke-opacity="0.48" stroke-width="1.4" />
+      <text x="542" y="119" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#2563EB">{ Java }</text>
+    </g>
+  </g>
+
+  <!-- 2: Glossy Mini 3D Isometric Cube -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 7; 0 0" dur="3.8s" repeatCount="indefinite" />
+    <g transform="translate(762, 92)" filter="url(#hero-soft-sh)">
+      <polygon points="0,-24 22,-12 0,0 -22,-12" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5" stroke-linejoin="round" />
+      <polygon points="-22,-12 0,0 0,24 -22,12" fill="#BFDBFE" stroke="#3B82F6" stroke-width="1.5" stroke-linejoin="round" />
+      <polygon points="22,-12 0,0 0,24 22,12" fill="#A7F3D0" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" />
+      <polygon points="0,-16 11,-10 0,-4 -11,-10" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.95" />
+    </g>
+  </g>
+
+  <!-- 3: Warm Coral Rotating Sparkle Star -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="3.2s" repeatCount="indefinite" />
+    <g transform="translate(548, 184)">
+      <path d="M0 -13 Q3 -3 13 0 Q3 3 0 13 Q-3 3 -13 0 Q-3 -3 0 -13 Z" fill="#F06449">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite" />
+      </path>
+    </g>
+  </g>
+</svg>

@@ -1,40 +1,33 @@
 <p align="center">
-  <img src="assets/hero-banner.svg" width="100%" alt="Ganesh M — Java Full-Stack Developer" />
+  <img src="assets/hero-studio-scene.svg" width="100%" alt="Ganesh M — Java Full-Stack Developer Studio" />
 </p>
 
-<br/>
-
-### Core Engineering — Java Full-Stack
-
 <p align="center">
-  <img src="assets/fullstack-core.svg" width="100%" alt="Java Full-Stack Engineering Stack" />
-</p>
-
-<br/>
-
-### Selected Projects
-
-<p align="center">
-  <img src="assets/work-spring.svg" width="49%" alt="Spring Boot Full-Stack CRUD Platform" />&nbsp;
-  <a href="https://github.com/Ganesh-17l/Pixloo"><img src="assets/work-pixloo.svg" width="49%" alt="Pixloo — Android GPU Live Wallpaper Studio" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Ganesh-17l/packture-international"><img src="assets/work-packture.svg" width="49%" alt="Packture International — 3D Product Catalog" /></a>&nbsp;
-  <img src="assets/work-kalai.svg" width="49%" alt="Kalai Tiles Gallery — 3D WebGL Showroom" />
+  <img src="assets/java-fullstack-machine.svg" width="100%" alt="Animated Java Full-Stack Architecture Machine" />
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="assets/section-divider-lab.svg" width="100%" alt="The Vibe Coding and Creative Lab" />
+  <a href="https://github.com/Ganesh-17l/Pixloo"><img src="assets/scene-pixloo.svg" width="49%" alt="Pixloo — Android GPU Live Wallpaper Studio" /></a>&nbsp;<a href="https://github.com/Ganesh-17l/packture-international"><img src="assets/scene-packture.svg" width="49%" alt="Packture International — Interactive 3D Catalog" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/vibe-coding-lab.svg" width="100%" alt="Vibe Coding and Creative R&amp;D Lab" />
+  <img src="assets/scene-spring.svg" width="49%" alt="Spring Boot Full-Stack CRUD Suite" />&nbsp;<img src="assets/scene-kalai.svg" width="49%" alt="Kalai Tiles Gallery — 3D WebGL Showroom" />
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="assets/footer-studio.svg" width="100%" alt="Ganesh M — Open to Java Full-Stack Roles and Creative Builds" />
+  <img src="assets/vibe-portal-divider.svg" width="100%" alt="Meanwhile in the Lab — Vibe Coding &amp; Creative Playground" />
+</p>
+
+<p align="center">
+  <img src="assets/vibe-coding-playground.svg" width="100%" alt="Vibe Coding &amp; Creative R&amp;D Playground" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="assets/studio-outro.svg" width="100%" alt="Built by Ganesh M — Let's Build" />
 </p>

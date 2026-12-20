@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="235" viewBox="0 0 412 235" role="img" aria-label="Spring CRUD Suite">
+  <defs>
+    <clipPath id="sc-clip-spring">
+      <rect x="0.75" y="0.75" width="410.5" height="233.5" rx="20" />
+    </clipPath>
+    <filter id="sc-sh-spring" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1C1917" flood-opacity="0.10" />
+    </filter>
+  </defs>
+
+  <g clip-path="url(#sc-clip-spring)">
+    <rect x="0" y="0" width="412" height="235" fill="#EFFBF6" />
+  </g>
+  <rect x="0.75" y="0.75" width="410.5" height="233.5" rx="20" fill="none" stroke="#BEEED8" stroke-width="1.5" />
+
+  <text x="24" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.4" font-weight="700" letter-spacing="1.0" fill="#059669">JAVA FULL-STACK</text>
+
+
+  <text x="24" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="800" letter-spacing="-0.4" fill="#1C1917">Spring CRUD Suite</text>
+
+  <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#57504B">RESTful platform with Spring</text>
+  <text x="24" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#57504B">Boot, JPA/Hibernate &amp; MySQL.</text>
+
+  <rect x="24" y="185" width="50" height="25" rx="12.5" fill="#FFFFFF" stroke="#BEEED8" stroke-width="1.1" />
+  <text x="49.0" y="201" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.4" font-weight="700" fill="#1C1917">Java</text>
+  <rect x="81" y="185" width="58" height="25" rx="12.5" fill="#FFFFFF" stroke="#BEEED8" stroke-width="1.1" />
+  <text x="110.0" y="201" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.4" font-weight="700" fill="#1C1917">Spring</text>
+  <rect x="146" y="185" width="52" height="25" rx="12.5" fill="#FFFFFF" stroke="#BEEED8" stroke-width="1.1" />
+  <text x="172.0" y="201" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.4" font-weight="700" fill="#1C1917">MySQL</text>
+
+  <!-- Right-Side Animated Mini Diorama -->
+  <defs>
+    <path id="sp-req" d="M300 100 L356 100" />
+    <path id="sp-res" d="M356 120 L300 120" />
+  </defs>
+  <!-- Pulsing 200 OK Badge -->
+  <rect x="292" y="54" width="76" height="24" rx="12" fill="#FFFFFF" stroke="#10B981" stroke-width="1.2">
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="2.0s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="308" cy="66" r="3.2" fill="#10B981" />
+  <text x="336" y="70" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#059669">200 OK</text>
+
+  <!-- Track lines -->
+  <line x1="300" y1="100" x2="356" y2="100" stroke="#A7F3D0" stroke-width="2" stroke-dasharray="4 4" />
+  <line x1="300" y1="120" x2="356" y2="120" stroke="#A7F3D0" stroke-width="2" stroke-dasharray="4 4" />
+
+  <!-- Bouncing Request & Response Packets -->
+  <circle r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.4">
+    <animateMotion dur="1.5s" begin="-0.35s" repeatCount="indefinite"><mpath href="#sp-req" /></animateMotion>
+  </circle>
+  <circle r="4.5" fill="#3B82F6" stroke="#FFFFFF" stroke-width="1.4">
+    <animateMotion dur="1.5s" begin="-1.05s" repeatCount="indefinite"><mpath href="#sp-res" /></animateMotion>
+  </circle>
+
+  <!-- Spring Gear Node -->
+  <g transform="translate(284, 110)" filter="url(#sc-sh-spring)">
+    <circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#10B981" stroke-width="1.6" />
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite" />
+      <circle cx="0" cy="0" r="8" fill="#ECFDF5" stroke="#059669" stroke-width="2" />
+      <line x1="0" y1="-12" x2="0" y2="-8.5" stroke="#059669" stroke-width="2.4" stroke-linecap="round" />
+      <line x1="0" y1="8.5" x2="0" y2="12" stroke="#059669" stroke-width="2.4" stroke-linecap="round" />
+      <line x1="-12" y1="0" x2="-8.5" y2="0" stroke="#059669" stroke-width="2.4" stroke-linecap="round" />
+      <line x1="8.5" y1="0" x2="12" y2="0" stroke="#059669" stroke-width="2.4" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- MySQL Cylinder -->
+  <g transform="translate(366, 110)" filter="url(#sc-sh-spring)">
+    <path d="M-24 10 V18 C-24 22 24 22 24 18 V10" fill="#FFFFFF" stroke="#059669" stroke-width="1.5" />
+    <path d="M-24 0 V8 C-24 12 24 12 24 8 V0" fill="#FFFFFF" stroke="#059669" stroke-width="1.5" />
+    <path d="M-24 -10 V-2 C-24 2 24 2 24 -2 V-10" fill="#FFFFFF" stroke="#059669" stroke-width="1.5" />
+    <ellipse cx="0" cy="-10" rx="24" ry="6" fill="#D1FAE5" stroke="#059669" stroke-width="1.5" />
+  </g>
+
+  <text x="328" y="168" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.2" font-weight="700" fill="#059669">REST &#x2194; JPA &#x2194; SQL</text>
+</svg>
