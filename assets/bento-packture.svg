@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="210" viewBox="0 0 448 210" role="img" aria-label="Packture — Interactive 3D Web">
+  <defs>
+    <filter id="pk-sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#2563EB" flood-opacity="0.14" />
+    </filter>
+    <style>
+      @keyframes pkFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4.5px); }
+      }
+      .pk-box { animation: pkFloat 4.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="446.5" height="208.5" rx="22" fill="#F0F6FF" stroke="#D3E3FC" stroke-width="1.5" />
+
+  <text x="26" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#2563EB">INTERACTIVE 3D WEB</text>
+  <text x="26" y="66" font-family="'Plus Jakarta Sans', 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6" fill="#1C1917">Packture</text>
+  <text x="26" y="94" font-family="'Plus Jakarta Sans', 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#57504B">Responsive 3D product catalog</text>
+  <text x="26" y="112" font-family="'Plus Jakarta Sans', 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#57504B">with dynamic variants, smart</text>
+  <text x="26" y="130" font-family="'Plus Jakarta Sans', 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#57504B">filtering &amp; live color switching.</text>
+  <rect x="26" y="160" width="54" height="24" rx="12" fill="#FFFFFF" stroke="#E5DCD3" stroke-width="1" />
+  <text x="53.0" y="175.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.8" font-weight="600" fill="#1C1917">React</text>
+  <rect x="87" y="160" width="74" height="24" rx="12" fill="#FFFFFF" stroke="#E5DCD3" stroke-width="1" />
+  <text x="124.0" y="175.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.8" font-weight="600" fill="#1C1917">3D Models</text>
+  <rect x="168" y="160" width="54" height="24" rx="12" fill="#FFFFFF" stroke="#E5DCD3" stroke-width="1" />
+  <text x="195.0" y="175.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="9.8" font-weight="600" fill="#1C1917">UI/UX</text>
+
+  <!-- Right Illustration: Isometric 3D Packaging Box + 3 Color Swatch Dots -->
+  <ellipse cx="364" cy="152" rx="40" ry="7.5" fill="#2563EB" opacity="0.10" />
+  <g class="pk-box">
+    <g transform="translate(364, 96)" filter="url(#pk-sh)">
+      <!-- Top face -->
+      <polygon points="0,-42 46,-18 0,6 -46,-18" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4" stroke-linejoin="round" />
+      <!-- Sealing tape strip across top -->
+      <polygon points="-24,-30 22,-6 12,-1 -34,-25" fill="#DBEAFE" opacity="0.92" />
+      <!-- Left face -->
+      <polygon points="-46,-18 0,6 0,52 -46,28" fill="#DCEAFF" stroke="#2563EB" stroke-width="1.4" stroke-linejoin="round" />
+      <!-- Right face -->
+      <polygon points="46,-18 0,6 0,52 46,28" fill="#BFDBFE" stroke="#2563EB" stroke-width="1.4" stroke-linejoin="round" />
+      <!-- Minimal printed label accent on left face -->
+      <polygon points="-34,-1 -12,11 -12,24 -34,12" fill="#FFFFFF" opacity="0.82" />
+      <line x1="-29" y1="8" x2="-17" y2="14.5" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- Floating Interactive Color-Swatch Selector Pill -->
+  <rect x="328" y="162" width="72" height="24" rx="12" fill="#FFFFFF" stroke="#D3E3FC" stroke-width="1" />
+  <circle cx="345" cy="174" r="6" fill="none" stroke="#2563EB" stroke-width="1.4" />
+  <circle cx="345" cy="174" r="3.6" fill="#2563EB" />
+  <circle cx="364" cy="174" r="4.2" fill="#F06449" />
+  <circle cx="383" cy="174" r="4.2" fill="#0D9488" />
+</svg>
