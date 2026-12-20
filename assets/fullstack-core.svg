@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="Java Full-Stack Engineering Core">
+  <defs>
+    <clipPath id="pillar-clip-0"><rect x="16" y="14" width="258" height="222" rx="16" /></clipPath>
+    <clipPath id="pillar-clip-1"><rect x="291" y="14" width="258" height="222" rx="16" /></clipPath>
+    <clipPath id="pillar-clip-2"><rect x="566" y="14" width="258" height="222" rx="16" /></clipPath>
+    <filter id="core-shadow" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.05" />
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="249" rx="20" fill="#FAFAF8" stroke="#E4E4E7" stroke-width="1" />
+  <g filter="url(#core-shadow)">
+    <rect x="16" y="14" width="258" height="222" rx="16" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+    <g clip-path="url(#pillar-clip-0)">
+      <rect x="16" y="14" width="258" height="3.5" fill="#2563EB" />
+    </g>
+  </g>
+  <g transform="translate(36, 30)"><rect x="3" y="4" width="18" height="6" rx="1.5" fill="none" stroke="#2563EB" stroke-width="1.8" /><rect x="3" y="14" width="18" height="6" rx="1.5" fill="none" stroke="#2563EB" stroke-width="1.8" /><circle cx="7" cy="7" r="1" fill="#2563EB" /><circle cx="7" cy="17" r="1" fill="#2563EB" /></g>
+  <text x="68" y="46.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#2563EB">BACKEND &amp; CORE JAVA</text>
+  <line x1="36" y1="64" x2="254" y2="64" stroke="#F1F5F9" stroke-width="1" />
+  <circle cx="40" cy="81.8" r="2.8" fill="#2563EB" opacity="0.82" />
+  <text x="52" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Java &amp; Core OOP</text>
+  <circle cx="40" cy="105.8" r="2.8" fill="#2563EB" opacity="0.82" />
+  <text x="52" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Spring Boot</text>
+  <circle cx="40" cy="129.8" r="2.8" fill="#2563EB" opacity="0.82" />
+  <text x="52" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Spring Framework</text>
+  <circle cx="40" cy="153.8" r="2.8" fill="#2563EB" opacity="0.82" />
+  <text x="52" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">RESTful Web Services</text>
+  <circle cx="40" cy="177.8" r="2.8" fill="#2563EB" opacity="0.82" />
+  <text x="52" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Spring Data JPA</text>
+  <circle cx="40" cy="201.8" r="2.8" fill="#2563EB" opacity="0.82" />
+  <text x="52" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Hibernate &amp; JDBC</text>
+  <g filter="url(#core-shadow)">
+    <rect x="291" y="14" width="258" height="222" rx="16" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+    <g clip-path="url(#pillar-clip-1)">
+      <rect x="291" y="14" width="258" height="3.5" fill="#EA580C" />
+    </g>
+  </g>
+  <g transform="translate(311, 30)"><rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="#EA580C" stroke-width="1.8" /><line x1="3" y1="9.5" x2="21" y2="9.5" stroke="#EA580C" stroke-width="1.8" /><circle cx="6.8" cy="6.8" r="0.9" fill="#EA580C" /><circle cx="9.8" cy="6.8" r="0.9" fill="#EA580C" /><path d="M8 14.2 H16" stroke="#EA580C" stroke-width="1.8" stroke-linecap="round" /></g>
+  <text x="343" y="46.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#EA580C">FRONTEND &amp; DATA</text>
+  <line x1="311" y1="64" x2="529" y2="64" stroke="#F1F5F9" stroke-width="1" />
+  <circle cx="315" cy="81.8" r="2.8" fill="#EA580C" opacity="0.82" />
+  <text x="327" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">React &amp; Hooks</text>
+  <circle cx="315" cy="105.8" r="2.8" fill="#EA580C" opacity="0.82" />
+  <text x="327" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">JavaScript (ES6+)</text>
+  <circle cx="315" cy="129.8" r="2.8" fill="#EA580C" opacity="0.82" />
+  <text x="327" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">HTML5 &amp; Modern CSS</text>
+  <circle cx="315" cy="153.8" r="2.8" fill="#EA580C" opacity="0.82" />
+  <text x="327" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">MySQL &amp; SQL</text>
+  <circle cx="315" cy="177.8" r="2.8" fill="#EA580C" opacity="0.82" />
+  <text x="327" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Python &amp; Pandas</text>
+  <circle cx="315" cy="201.8" r="2.8" fill="#EA580C" opacity="0.82" />
+  <text x="327" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Matplotlib &amp; Seaborn</text>
+  <g filter="url(#core-shadow)">
+    <rect x="566" y="14" width="258" height="222" rx="16" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+    <g clip-path="url(#pillar-clip-2)">
+      <rect x="566" y="14" width="258" height="3.5" fill="#0F172A" />
+    </g>
+  </g>
+  <g transform="translate(586, 30)"><circle cx="7" cy="6.5" r="2.2" fill="none" stroke="#0F172A" stroke-width="1.8" /><circle cx="7" cy="17.5" r="2.2" fill="none" stroke="#0F172A" stroke-width="1.8" /><circle cx="17" cy="11.5" r="2.2" fill="none" stroke="#0F172A" stroke-width="1.8" /><path d="M7 8.7 V15.3 M9.2 6.8 C13 6.8 14.5 9.2 14.8 11.2" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" /></g>
+  <text x="618" y="46.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#0F172A">WORKFLOW &amp; QUALITY</text>
+  <line x1="586" y1="64" x2="804" y2="64" stroke="#F1F5F9" stroke-width="1" />
+  <circle cx="590" cy="81.8" r="2.8" fill="#0F172A" opacity="0.82" />
+  <text x="602" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Git &amp; GitHub</text>
+  <circle cx="590" cy="105.8" r="2.8" fill="#0F172A" opacity="0.82" />
+  <text x="602" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Maven Build</text>
+  <circle cx="590" cy="129.8" r="2.8" fill="#0F172A" opacity="0.82" />
+  <text x="602" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Postman API Testing</text>
+  <circle cx="590" cy="153.8" r="2.8" fill="#0F172A" opacity="0.82" />
+  <text x="602" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">JUnit / JVM Tests</text>
+  <circle cx="590" cy="177.8" r="2.8" fill="#0F172A" opacity="0.82" />
+  <text x="602" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Clean Architecture</text>
+  <circle cx="590" cy="201.8" r="2.8" fill="#0F172A" opacity="0.82" />
+  <text x="602" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#18181B">Responsive UI/UX</text>
+</svg>
