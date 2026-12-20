@@ -1,78 +1,59 @@
 <div align="center">
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img src="assets/hero-light.svg" alt="Ganesh M — Java Full-Stack Developer" width="100%" />
-  </picture>
+  <img src="assets/arcade-hero.svg" alt="GANESH M — Java Full-Stack, Android Compose &amp; 3D WebGL" width="100%" />
 
   <br /><br />
 
-  <!-- Quick Links & Availability (Replace placeholder URLs below before publishing) -->
-  <p>
+  <!-- Update placeholder contact URLs with your live profiles -->
+  <p align="center">
     <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">
-      <img src="https://img.shields.io/badge/LinkedIn-Update_URL-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn (Update URL)" />
+      <img src="https://img.shields.io/badge/LinkedIn-Update_Handle-00F5D4?style=flat-square&logo=linkedin&logoColor=0D1117&labelColor=0D1117" alt="LinkedIn (Update URL)" />
     </a>
     <a href="mailto:YOUR_EMAIL@example.com">
-      <img src="https://img.shields.io/badge/Email-YOUR__EMAIL%40example.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email (Update Address)" />
+      <img src="https://img.shields.io/badge/Email-YOUR__EMAIL%40example.com-FF6B4A?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email (Update Address)" />
     </a>
     <a href="https://YOUR_PORTFOLIO_DOMAIN.example.com">
-      <img src="https://img.shields.io/badge/Portfolio-Update_URL-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio (Update URL)" />
+      <img src="https://img.shields.io/badge/Portfolio-Update_URL-FFD166?style=flat-square&logo=vercel&logoColor=0D1117&labelColor=0D1117" alt="Portfolio (Update URL)" />
     </a>
-    <img src="https://img.shields.io/badge/Location-Chennai_%C2%B7_Bengaluru_%C2%B7_Coimbatore-059669?style=flat-square" alt="Location: Chennai · Bengaluru · Coimbatore" />
   </p>
+
+  <br />
+
+  <img src="assets/player-hud.svg" alt="Player Telemetry HUD" width="100%" />
 
 </div>
 
----
+<br />
 
-### Engineering Focus
-
-MCA postgraduate (**2025**) and **B.Sc Computer Science** graduate specializing in **Java Full-Stack Engineering** — designing cleanly layered RESTful services with **Spring Boot, Hibernate/JPA, and MySQL** paired with responsive **React** frontends. Combining hands-on **Python Data Analysis** internship experience (**Pandas, Matplotlib, Seaborn**) with creative **Three.js / WebGL** graphics and hardware-accelerated **Kotlin / Jetpack Compose** Android engineering.
+> **Java Full-Stack Developer** crafting clean **Spring Boot**, **Hibernate/JPA**, and **MySQL** backends paired with **React** UIs. Backing production engineering with **Python Data Analysis** (**Pandas, Matplotlib, Seaborn**) and creative **Three.js / WebGL** &amp; **Kotlin / Jetpack Compose** graphics.
 
 ---
 
-### Featured Engineering Work
+### `01 // SELECT CARTRIDGE — FEATURED BUILDS`
 
 <div align="center">
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Ganesh-17l/Pixloo">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-pixloo-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-pixloo-light.svg" />
-          <img src="assets/card-pixloo-light.svg" alt="Pixloo — Live Wallpaper Studio" width="100%" />
-        </picture>
+        <img src="assets/cartridge-pixloo.svg" alt="SLOT 01 — PIXLOO" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Ganesh-17l">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-kalai-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-kalai-light.svg" />
-          <img src="assets/card-kalai-light.svg" alt="Kalai Tiles Gallery" width="100%" />
-        </picture>
+        <img src="assets/cartridge-kalai.svg" alt="SLOT 02 — KALAI TILES GALLERY" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Ganesh-17l">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-packture-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-packture-light.svg" />
-          <img src="assets/card-packture-light.svg" alt="Packture International" width="100%" />
-        </picture>
+        <img src="assets/cartridge-packture.svg" alt="SLOT 03 — PACKTURE INTERNATIONAL" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Ganesh-17l">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-todo-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-todo-light.svg" />
-          <img src="assets/card-todo-light.svg" alt="Spring Boot Full-Stack Suite" width="100%" />
-        </picture>
+        <img src="assets/cartridge-spring.svg" alt="SLOT 04 — SPRING FULL-STACK APP" width="100%" />
       </a>
     </td>
   </tr>
@@ -81,79 +62,56 @@ MCA postgraduate (**2025**) and **B.Sc Computer Science** graduate specializing 
 
 ---
 
-### Technical Architecture Stack
+### `02 // EQUIPPED LOADOUT — TECH STACK`
 
-| Domain | Core Technologies |
+| Slot | Equipped Modules |
 | :--- | :--- |
-| **Backend & Core** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Framework](https://img.shields.io/badge/Spring_Framework-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-0F172A?style=flat-square) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) ![JDBC](https://img.shields.io/badge/JDBC-475569?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square) |
-| **Databases & Data** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) |
-| **Frontend & 3D Web** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black) |
-| **Mobile & Tooling** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+| **Backend &amp; Data** | ![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=00F5D4&labelColor=0D1117) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=00F5D4&labelColor=0D1117) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-161B22?style=flat-square&labelColor=0D1117&color=262E3A) ![Hibernate](https://img.shields.io/badge/Hibernate-161B22?style=flat-square&logo=hibernate&logoColor=FFD166&labelColor=0D1117) ![JDBC](https://img.shields.io/badge/JDBC-161B22?style=flat-square&labelColor=0D1117&color=262E3A) ![REST APIs](https://img.shields.io/badge/REST_APIs-161B22?style=flat-square&labelColor=0D1117&color=262E3A) ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=00F5D4&labelColor=0D1117) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FFD166&labelColor=0D1117) ![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=00F5D4&labelColor=0D1117) |
+| **Frontend &amp; 3D** | ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=00F5D4&labelColor=0D1117) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=FFD166&labelColor=0D1117) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=FF6B4A&labelColor=0D1117) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=00F5D4&labelColor=0D1117) ![Three.js](https://img.shields.io/badge/Three.js-161B22?style=flat-square&logo=threedotjs&logoColor=E6EDF3&labelColor=0D1117) ![WebGL](https://img.shields.io/badge/WebGL-161B22?style=flat-square&logo=webgl&logoColor=FF6B4A&labelColor=0D1117) ![GSAP](https://img.shields.io/badge/GSAP-161B22?style=flat-square&logo=greensock&logoColor=00F5D4&labelColor=0D1117) |
+| **Mobile &amp; DevOps** | ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=A78BFA&labelColor=0D1117) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=00F5D4&labelColor=0D1117) ![Android](https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=00F5D4&labelColor=0D1117) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=FF6B4A&labelColor=0D1117) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3&labelColor=0D1117) ![Maven](https://img.shields.io/badge/Maven-161B22?style=flat-square&logo=apachemaven&logoColor=FF6B4A&labelColor=0D1117) ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6B4A&labelColor=0D1117) |
 
 ---
 
-### Education & Credentials
-
-| Track | Institution / Organization | Scope & Period |
-| :--- | :--- | :--- |
-| **Master of Computer Applications (MCA)** | Excel Engineering College | 2023 – 2025 |
-| **B.Sc in Computer Science** | Sri Vidya Mandir Arts and Science College | 2020 – 2023 |
-| **Data Analysis Intern** | Logan Info-tech, Salem | Python · Pandas · Matplotlib · Seaborn |
-| **Certifications** | Pumo Technovation · Skill India / RINEX | Java Full Stack Development · Web Development |
-
----
-
-### GitHub Metrics
+### `03 // ARCADE GRID — CONTRIBUTION SNAKE`
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center" width="54%">
-      <picture>
-        <source
-          media="(prefers-color-scheme: dark)"
-          srcset="https://github-readme-stats.vercel.app/api?username=Ganesh-17l&show_icons=true&hide_border=false&bg_color=161B22&border_color=30363D&title_color=F0F6FC&icon_color=38BDF8&text_color=8B949E"
-        />
-        <source
-          media="(prefers-color-scheme: light)"
-          srcset="https://github-readme-stats.vercel.app/api?username=Ganesh-17l&show_icons=true&hide_border=false&bg_color=F8FAFC&border_color=E2E8F0&title_color=0F172A&icon_color=2563EB&text_color=475569"
-        />
-        <img
-          src="https://github-readme-stats.vercel.app/api?username=Ganesh-17l&show_icons=true&hide_border=false&bg_color=F8FAFC&border_color=E2E8F0&title_color=0F172A&icon_color=2563EB&text_color=475569"
-          alt="Ganesh-17l GitHub Stats"
-          height="168"
-        />
-      </picture>
-    </td>
-    <td align="center" width="46%">
-      <picture>
-        <source
-          media="(prefers-color-scheme: dark)"
-          srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh-17l&layout=compact&hide_border=false&bg_color=161B22&border_color=30363D&title_color=F0F6FC&text_color=8B949E"
-        />
-        <source
-          media="(prefers-color-scheme: light)"
-          srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh-17l&layout=compact&hide_border=false&bg_color=F8FAFC&border_color=E2E8F0&title_color=0F172A&text_color=475569"
-        />
-        <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh-17l&layout=compact&hide_border=false&bg_color=F8FAFC&border_color=E2E8F0&title_color=0F172A&text_color=475569"
-          alt="Ganesh-17l Top Languages"
-          height="168"
-        />
-      </picture>
-    </td>
-  </tr>
-</table>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ganesh-17l/Ganesh-17l/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ganesh-17l/Ganesh-17l/output/github-snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/Ganesh-17l/Ganesh-17l/output/github-snake-dark.svg" alt="Contribution Snake Animation" width="100%" />
+  </picture>
+</div>
+
+---
+
+### `04 // HIGH SCORES — GITHUB TELEMETRY`
+
+<div align="center">
+  <p>
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=Ganesh-17l&show_icons=true&bg_color=0D1117&title_color=00F5D4&icon_color=FF6B4A&text_color=E6EDF3&border_color=262E3A"
+      alt="Ganesh-17l GitHub Stats"
+      height="168"
+    />
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganesh-17l&layout=compact&bg_color=0D1117&title_color=00F5D4&icon_color=FF6B4A&text_color=E6EDF3&border_color=262E3A"
+      alt="Ganesh-17l Top Languages"
+      height="168"
+    />
+  </p>
+  <p>
+    <img
+      src="https://streak-stats.demolab.com/?user=Ganesh-17l&background=0D1117&ring=00F5D4&fire=FF6B4A&currStreakLabel=00F5D4&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&border=262E3A"
+      alt="Ganesh-17l GitHub Streak"
+      height="164"
+    />
+  </p>
 </div>
 
 <br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-light.svg" alt="" width="100%" />
-  </picture>
+  <img src="assets/hud-divider.svg" alt="" width="100%" />
   <br /><br />
-  <sub><b>Ganesh M</b> &#183; Built with precision</sub>
+  <sub><code>ENGINEERED BY GANESH M  •  INSERT COFFEE TO CONTINUE</code></sub>
 </div>

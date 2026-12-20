@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" role="img" aria-label="GANESH M — Java Full-Stack, Android Compose &amp; 3D WebGL">
+  <defs>
+    <clipPath id="cabinet-clip">
+      <rect x="0.75" y="0.75" width="918.5" height="258.5" rx="18" />
+    </clipPath>
+    <pattern id="pixel-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.0" fill="#E6EDF3" opacity="0.035" />
+    </pattern>
+    <linearGradient id="scanline-shimmer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="marquee-glow" cx="0.50" cy="0.48" r="0.55">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      @keyframes statusPulse {
+        0% { transform: scale(1); opacity: 0.78; }
+        70% { transform: scale(2.2); opacity: 0; }
+        100% { transform: scale(2.2); opacity: 0; }
+      }
+      @keyframes scanDrift {
+        0% { transform: translateY(-48px); }
+        100% { transform: translateY(270px); }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .hud-pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: statusPulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .scanline-bar {
+        animation: scanDrift 6.5s linear infinite;
+      }
+      .blink-cursor {
+        animation: cursorBlink 1.1s steps(1, end) infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cabinet-clip)">
+    <rect x="0" y="0" width="920" height="260" fill="#0D1117" />
+    <rect x="0" y="0" width="920" height="260" fill="url(#marquee-glow)" />
+    <rect x="0" y="0" width="920" height="260" fill="url(#pixel-dots)" />
+    <rect class="scanline-bar" x="0" y="0" width="920" height="44" fill="url(#scanline-shimmer)" />
+  </g>
+
+  <!-- Outer Cabinet Bezel -->
+  <rect x="0.75" y="0.75" width="918.5" height="258.5" rx="18" fill="none" stroke="#262E3A" stroke-width="1.5" />
+
+  <!-- Corner HUD Brackets (Mint & Coral) -->
+  <g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 34 L16 16 L34 16" stroke="#00F5D4" opacity="0.82" />
+    <path d="M886 16 L904 16 L904 34" stroke="#FF6B4A" opacity="0.82" />
+    <path d="M16 226 L16 244 L34 244" stroke="#FF6B4A" opacity="0.82" />
+    <path d="M886 244 L904 244 L904 226" stroke="#00F5D4" opacity="0.82" />
+  </g>
+
+  <!-- Top-Left Console Indicator LEDs -->
+  <circle cx="40" cy="34" r="4" fill="#FF6B4A" />
+  <circle cx="55" cy="34" r="4" fill="#FFD166" />
+  <circle cx="70" cy="34" r="4" fill="#00F5D4" />
+  <text x="86" y="37.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#8B949E">ARCADE STUDIO // REV 2.2</text>
+
+  <!-- Top-Right Live Status HUD -->
+  <rect x="616" y="20" width="268" height="28" rx="14" fill="#102224" stroke="#00F5D4" stroke-opacity="0.36" stroke-width="1" />
+  <circle class="hud-pulse-ring" cx="634" cy="34" r="3.6" fill="#00F5D4" />
+  <circle cx="634" cy="34" r="3.6" fill="#00F5D4" />
+  <text x="647" y="37.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.9" fill="#00F5D4">PLAYER 01 // AVAILABLE FOR HIRE</text>
+
+  <!-- Bold Display Title with 2px Mint Drop-Offset -->
+  <text x="462" y="127" text-anchor="middle" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="3.5" fill="#00F5D4" opacity="0.92">GANESH M</text>
+  <text x="460" y="125" text-anchor="middle" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="3.5" fill="#E6EDF3">GANESH M</text>
+
+  <!-- Clean Role Ribbon -->
+  <text x="460" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#E6EDF3">JAVA FULL-STACK<tspan fill="#00F5D4">  &#x2022;  </tspan>ANDROID COMPOSE<tspan fill="#FF6B4A">  &#x2022;  </tspan>3D WEBGL &amp; SHADERS</text>
+
+  <!-- Micro-HUD Line with Blinking Cursor -->
+  <rect x="234" y="191" width="452" height="28" rx="7" fill="#161B22" stroke="#262E3A" stroke-width="1" />
+  <text x="460" y="209" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#FFD166">SYS.READY &#x2014; CHENNAI / BENGALURU / COIMBATORE <tspan class="blink-cursor" fill="#00F5D4">_</tspan></text>
+</svg>
