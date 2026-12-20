@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="175" viewBox="0 0 440 175" role="img" aria-label="Pixloo — Live Wallpaper Studio">
+  <defs>
+    <clipPath id="card-clip-pixloo-dark">
+      <rect x="0.5" y="0.5" width="439" height="174" rx="14" />
+    </clipPath>
+    <linearGradient id="card-line-pixloo-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.75" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      @keyframes arrowNudge {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.72; }
+        50% { transform: translate(1.5px, -1.5px); opacity: 1; }
+      }
+      .card-arrow-pixloo-dark {
+        animation: arrowNudge 3.2s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-pixloo-dark)">
+    <rect x="0" y="0" width="440" height="175" fill="#161B22" />
+    <rect x="16" y="0.5" width="240" height="1.5" fill="url(#card-line-pixloo-dark)" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="439" height="174" rx="14" fill="none" stroke="#30363D" stroke-width="1" />
+
+  <!-- Category Eyebrow -->
+  <text x="22" y="30" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">01 · MOBILE / GPU</text>
+
+  <!-- Crisp Diagonal Link Arrow -->
+  <g class="card-arrow-pixloo-dark" stroke="#8B949E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="406" y1="30" x2="415" y2="21" />
+    <polyline points="408,21 415,21 415,28" />
+  </g>
+
+  <!-- Project Title -->
+  <text x="22" y="57" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.3" fill="#F0F6FC">Pixloo — Live Wallpaper Studio</text>
+
+  <!-- 2-Line Architectural Summary -->
+  <text x="22" y="83" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8B949E">Hardware-accelerated Android WallpaperService with 6</text>
+  <text x="22" y="102" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8B949E">AGSL shaders, 30/60 FPS pacing &amp; 90+ JVM unit tests.</text>
+
+  <!-- Tech Pills -->
+  <rect x="22" y="128" width="65" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <text x="54.5" y="143.8" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="600" fill="#F0F6FC">Kotlin</text>
+  <rect x="95" y="128" width="127" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <text x="158.5" y="143.8" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="600" fill="#F0F6FC">Jetpack Compose</text>
+  <rect x="230" y="128" width="106" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+  <text x="283.0" y="143.8" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="600" fill="#F0F6FC">AGSL Shaders</text>
+</svg>
